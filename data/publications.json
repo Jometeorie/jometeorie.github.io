@@ -1,5 +1,26 @@
 [
   {
+    "title": "EvoViM: Recursively Self-Evolving Visual Agents for Exploration with Deferred Queries",
+    "authors": "Xinyu Cao, Tianjie Ju, Zhuosheng Zhang",
+    "venue": "",
+    "year": 2026,
+    "kind": "",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.28574",
+      "pdf": "",
+      "code": "https://github.com/Lewis-Xinyu/EvoViM",
+      "project": "https://evovim.github.io/"
+    },
+    "first_author": false,
+    "status_rank": 0,
+    "image": {
+      "src": "./assets/images/publications/evovim.webp",
+      "alt": "EvoViM framework showing task execution, visual memory, and memory program evolution",
+      "width": 825,
+      "height": 432
+    }
+  },
+  {
     "title": "LiveGeo: Benchmarking Geographic Agents in Continuously Evolving Worlds",
     "authors": "Pengcheng Zhou, Xuanyu Liu, Yanchen Yin, Tianjie Ju, Bobo Li, Shengqiong Wu, Hao Fei, Mong-Li Lee, Wynne Hsu",
     "venue": "",
@@ -130,7 +151,7 @@
   },
   {
     "title": "First Things First: Teaching LLM-Based Agents to Prioritize Must-Haves before Nice-to-Haves",
-    "authors": "Tianjie Ju*, Xinyue Xu*, Wanxuan Sun, Lingxiao Diao, Gongshen Liu, Zhuosheng Zhang, Cheng Yang",
+    "authors": "Tianjie Ju, Xinyue Xu, Wanxuan Sun, Lingxiao Diao, Gongshen Liu, Zhuosheng Zhang, Cheng Yang",
     "venue": "EMNLP 2026 (Findings)",
     "year": 2026,
     "kind": "",
@@ -151,7 +172,7 @@
   },
   {
     "title": "Causal Probing for Internal Visual Representations in Multimodal Large Language Models",
-    "authors": "Zehao Deng*, Tianjie Ju*, Zheng Wu, Liangbo He, Jun Lan, Huijia Zhu, Weiqiang Wang, Zhuosheng Zhang",
+    "authors": "Zehao Deng, Tianjie Ju, Zheng Wu, Liangbo He, Jun Lan, Huijia Zhu, Weiqiang Wang, Zhuosheng Zhang",
     "venue": "EMNLP 2026 (Main)",
     "year": 2026,
     "kind": "",
@@ -236,7 +257,7 @@
   },
   {
     "title": "Probing Then Editing Response Personality of Large Language Models",
-    "authors": "Tianjie Ju*, Zhenyu Shao*, Bowen Wang, Yujia Chen, Zhuosheng Zhang, Hao Fei, Mong-Li Lee, Wynne Hsu, Sufeng Duan, Gongshen Liu",
+    "authors": "Tianjie Ju, Zhenyu Shao, Bowen Wang, Yujia Chen, Zhuosheng Zhang, Hao Fei, Mong-Li Lee, Wynne Hsu, Sufeng Duan, Gongshen Liu",
     "venue": "COLM 2025",
     "year": 2025,
     "kind": "",
@@ -257,7 +278,7 @@
   },
   {
     "title": "Watch out Your Album! on the Inadvertent Privacy Memorization in Multi-Modal Large Language Models",
-    "authors": "Tianjie Ju*, Yi Hua*, Hao Fei, Zhenyu Shao, Yubin Zheng, Haodong Zhao, Mong-Li Lee, Wynne Hsu, Zhuosheng Zhang, Gongshen Liu",
+    "authors": "Tianjie Ju, Yi Hua, Hao Fei, Zhenyu Shao, Yubin Zheng, Haodong Zhao, Mong-Li Lee, Wynne Hsu, Zhuosheng Zhang, Gongshen Liu",
     "venue": "ICML 2025",
     "year": 2025,
     "kind": "",
@@ -299,7 +320,7 @@
   },
   {
     "title": "Investigating the Adaptive Robustness with Knowledge Conflicts in LLM-Based Multi-Agent Systems",
-    "authors": "Tianjie Ju*, Bowen Wang*, Hao Fei, Mong-Li Lee, Wynne Hsu, Yun Li, Qianren Wang, Pengzhou Cheng, Zongru Wu, Zhuosheng Zhang, Gongshen Liu",
+    "authors": "Tianjie Ju, Bowen Wang, Hao Fei, Mong-Li Lee, Wynne Hsu, Yun Li, Qianren Wang, Pengzhou Cheng, Zongru Wu, Zhuosheng Zhang, Gongshen Liu",
     "venue": "ICML Workshop 2025",
     "year": 2025,
     "kind": "",
@@ -428,7 +449,7 @@
   },
   {
     "title": "On the Adaptive Psychological Persuasion of Large Language Models",
-    "authors": "Tianjie Ju*, Yujia Chen*, Hao Fei, Mong-Li Lee, Wynne Hsu, Pengzhou Cheng, Zongru Wu, Zhuosheng Zhang, Gongshen Liu",
+    "authors": "Tianjie Ju, Yujia Chen, Hao Fei, Mong-Li Lee, Wynne Hsu, Pengzhou Cheng, Zongru Wu, Zhuosheng Zhang, Gongshen Liu",
     "venue": "",
     "year": 2025,
     "kind": "",

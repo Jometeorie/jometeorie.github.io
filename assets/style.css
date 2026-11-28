@@ -1,16 +1,16 @@
 :root {
-  --bg: #f8f5ec;
+  --bg: #eef6ee;
   --fg: #242820;
-  --muted: #746e60;
-  --line: #e3dccb;
-  --card: #fffef9;
-  --surface: #f5f1e6;
-  --shadow: 0 1px 3px rgba(74, 62, 36, 0.08);
+  --muted: #58675c;
+  --line: #d8e5d8;
+  --card: #fbfdfb;
+  --surface: #e6f0e6;
+  --shadow: 0 1px 3px rgba(35, 62, 43, 0.08);
   --radius: 14px;
   --radius-sm: 10px;
   --max: 1280px;
   --accent: #374151;
-  --accent-soft: #eee8d8;
+  --accent-soft: #e1ede2;
 }
 
 * {
@@ -39,7 +39,7 @@ body {
     "Apple Color Emoji",
     "Segoe UI Emoji";
   color: var(--fg);
-  background: linear-gradient(180deg, #fcfaf5 0%, var(--bg) 55%, #f4efdf 100%) fixed;
+  background: var(--bg);
   line-height: 1.55;
 }
 
@@ -83,7 +83,7 @@ code {
   position: sticky;
   top: 0;
   z-index: 40;
-  background: rgba(248, 245, 236, 0.94);
+  background: var(--bg);
   backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--line);
 }
@@ -199,7 +199,7 @@ code {
 .profile-name-cn {
   display: block;
   margin-top: 5px;
-  color: #5f5748;
+  color: var(--muted);
   font-size: 19px;
   font-weight: 550;
   letter-spacing: 0.06em;
@@ -257,7 +257,7 @@ code {
 }
 
 .profile-links a:focus-visible {
-  outline: 2px solid #806d43;
+  outline: 2px solid #4f7758;
   outline-offset: 4px;
   border-radius: 2px;
 }
@@ -332,12 +332,12 @@ code {
   overflow-x: hidden;
   overflow-y: auto;
   padding-right: 10px;
-  scrollbar-color: #b9a476 transparent;
+  scrollbar-color: #8ba891 transparent;
   scrollbar-width: thin;
 }
 
 .news-scroll:focus-visible {
-  outline: 2px solid #806d43;
+  outline: 2px solid #4f7758;
   outline-offset: 3px;
 }
 
@@ -351,7 +351,7 @@ code {
 
 .news-scroll::-webkit-scrollbar-thumb {
   border-radius: 999px;
-  background: #b9a476;
+  background: #8ba891;
 }
 
 .list {
@@ -547,7 +547,7 @@ code {
   padding: 14px 18px;
   border: 1px solid var(--line);
   border-radius: var(--radius);
-  background: rgba(255, 254, 249, 0.78);
+  background: var(--card);
 }
 
 .pub-figure {
@@ -556,7 +556,7 @@ code {
   justify-content: center;
   min-width: 0;
   padding: 6px;
-  border: 1px solid #e9e4d8;
+  border: 1px solid var(--line);
   border-radius: var(--radius-sm);
   background: #fff;
   cursor: zoom-in;
@@ -565,12 +565,12 @@ code {
 
 .pub-figure:hover,
 .pub-figure:focus-visible {
-  border-color: #b9a476;
-  box-shadow: 0 3px 14px rgba(74, 62, 36, 0.1);
+  border-color: #8ba891;
+  box-shadow: 0 3px 14px rgba(35, 62, 43, 0.1);
 }
 
 .pub-figure:focus-visible {
-  outline: 2px solid #806d43;
+  outline: 2px solid #4f7758;
   outline-offset: 3px;
 }
 

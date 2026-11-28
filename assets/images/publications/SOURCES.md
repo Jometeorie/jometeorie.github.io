@@ -1,8 +1,17 @@
 # Publication overview images
 
-Images selected from the corresponding papers or their authors’ project pages, retrieved on November 18, 2026. Converted to WebP for the homepage; no illustrative content has been generated. Figure labels and diagrams are preserved.
+Images selected from the corresponding papers or their authors’ project pages and converted to WebP for the homepage. Figure labels and diagrams are preserved.
 
 The personality-editing thumbnail combines the paper’s probing and editing diagrams.
+
+## EvoViM: Recursively Self-Evolving Visual Agents for Exploration with Deferred Queries
+
+Local image: `evovim.webp` (825 × 432).
+
+- Source: https://arxiv.org/html/2611.28574v2/framework.png
+- Retrieved: November 28, 2026
+- Figure: Figure 2, Overview of EvoViM
+- Description: The agent queries visual memory during task execution, and a frozen model revises the memory program using development episodes.
 
 ## LiveGeo: Benchmarking Geographic Agents in Continuously Evolving Worlds
 
