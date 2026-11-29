@@ -213,6 +213,27 @@
     }
   },
   {
+    "title": "Do Latent Tokens Think? A Causal and Adversarial Analysis of Chain-of-Continuous-Thought",
+    "authors": "Yuyi Zhang, Boyu Tang, Tianjie Ju, Sufeng Duan, Gongshen Liu",
+    "venue": "EMNLP 2026 (Main)",
+    "year": 2026,
+    "kind": "",
+    "links": {
+      "paper": "https://aclanthology.org/2026.emnlp-main.186/",
+      "pdf": "",
+      "code": "",
+      "project": ""
+    },
+    "first_author": false,
+    "status_rank": 2,
+    "image": {
+      "src": "./assets/images/publications/latent-tokens.webp",
+      "alt": "Perturbation experiments comparing explicit chain-of-thought tokens with COCONUT latent tokens",
+      "width": 840,
+      "height": 441
+    }
+  },
+  {
     "title": "Reasoning or Rambling? Exploring the Effect of Thinking on Agent Persuasion",
     "authors": "Haodong Zhao, Jidong Li, Zhaomin Wu, Tianjie Ju, Zhuosheng Zhang, Bingsheng He, Gongshen Liu",
     "venue": "EMNLP 2026 (Findings)",
@@ -231,6 +252,27 @@
       "alt": "Overview of Reasoning or Rambling? Exploring the Effect of Thinking on Agent Persuasion",
       "width": 953,
       "height": 521
+    }
+  },
+  {
+    "title": "Source-Free Open-World RF Fingerprint Identification",
+    "authors": "Kunling Li, Cunqing Hua, Hongyu Zhu, Tianjie Ju, Pengwenlong Gu",
+    "venue": "ICML 2026",
+    "year": 2026,
+    "kind": "",
+    "links": {
+      "paper": "https://proceedings.mlr.press/v306/li26bl.html",
+      "pdf": "",
+      "code": "https://github.com/likunling-jingjing/SFOW_RFFI",
+      "project": ""
+    },
+    "first_author": false,
+    "status_rank": 2,
+    "image": {
+      "src": "./assets/images/publications/source-free-rf.webp",
+      "alt": "Overview of the source-free open-world RF fingerprint identification framework",
+      "width": 1400,
+      "height": 725
     }
   },
   {
@@ -295,6 +337,48 @@
       "alt": "Overview of Watch out Your Album! on the Inadvertent Privacy Memorization in Multi-Modal Large Language Models",
       "width": 593,
       "height": 559
+    }
+  },
+  {
+    "title": "MIND: Towards Immersive Psychological Healing with Multi-Agent Inner Dialogue",
+    "authors": "Yujia Chen, Changsong Li, Yiming Wang, Tianjie Ju, Qingqing Xiao, Nan Zhang, Zifan Kong, Peng Wang, Binyu Yan",
+    "venue": "EMNLP 2025 (Findings)",
+    "year": 2025,
+    "kind": "",
+    "links": {
+      "paper": "https://aclanthology.org/2025.findings-emnlp.499/",
+      "pdf": "",
+      "code": "",
+      "project": ""
+    },
+    "first_author": false,
+    "status_rank": 2,
+    "image": {
+      "src": "./assets/images/publications/mind.webp",
+      "alt": "MIND overview showing how the Trigger, Devil, Guide, and Strategist interact with the player",
+      "width": 1368,
+      "height": 414
+    }
+  },
+  {
+    "title": "FedDEAP: Adaptive Dual-Prompt Tuning for Multi-Domain Federated Learning",
+    "authors": "Yubin Zheng, Pak-Hei Yeung, Jing Xia, Tianjie Ju, Peng Tang, Weidong Qiu, Jagath C. Rajapakse",
+    "venue": "ACM Multimedia 2025",
+    "year": 2025,
+    "kind": "",
+    "links": {
+      "paper": "https://doi.org/10.1145/3746027.3754587",
+      "pdf": "https://arxiv.org/pdf/2510.18837",
+      "code": "https://github.com/zyb98/FedDEAP",
+      "project": ""
+    },
+    "first_author": false,
+    "status_rank": 2,
+    "image": {
+      "src": "./assets/images/publications/feddeap.webp",
+      "alt": "FedDEAP framework showing dual-prompt tuning on clients and aggregation on the server",
+      "width": 1370,
+      "height": 520
     }
   },
   {

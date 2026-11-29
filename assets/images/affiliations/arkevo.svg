@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" role="img" aria-labelledby="title">
+  <title id="title">Arkevo</title>
+  <defs>
+    <mask id="mark-cutouts" x="0" y="0" width="100" height="100" maskUnits="userSpaceOnUse">
+      <rect width="100" height="100" fill="white" />
+      <path d="M0.000000 0.000000L25.778071 25.778071M100.000000 0.000000L58.262839 25.042297M100.000000 100.000000L58.837314 58.837314M0.000000 100.000000L25.042297 58.262839" fill="none" stroke="black" stroke-width="3.82" />
+      <rect x="23.076923" y="23.076923" width="38.461538" height="38.461538" fill="black" />
+    </mask>
+  </defs>
+  <rect width="100" height="100" fill="#101010" mask="url(#mark-cutouts)" />
+</svg>

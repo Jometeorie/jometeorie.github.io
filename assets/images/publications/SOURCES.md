@@ -85,6 +85,13 @@ Local image: `conflictguard.webp` (1400 × 764).
 - Figure: S4.F2
 - Description: Figure 2: Overview of ConflictGuard . Vanilla GUI agents suffer from premise-blind execution and awareness-action mismatch. ConflictGuard performs offline calibration to extract conflict condition directions and an anti-overcompliance direction, and applies conditional steering at inference time to promote conflict termination.
 
+## Do Latent Tokens Think? A Causal and Adversarial Analysis of Chain-of-Continuous-Thought
+
+Local image `latent-tokens.webp` (840 × 441) comes from Figure 1 of the paper. It compares perturbations of explicit chain-of-thought tokens and continuous latent tokens in COCONUT.
+
+- Source: https://arxiv.org/html/2512.21711v2/steering.png
+- Version of record: https://aclanthology.org/2026.emnlp-main.186/
+
 ## Reasoning or Rambling? Exploring the Effect of Thinking on Agent Persuasion
 
 Local image: `reasoning-or-rambling.webp` (953 × 521).
@@ -92,6 +99,13 @@ Local image: `reasoning-or-rambling.webp` (953 × 521).
 - Source: https://arxiv.org/html/2509.21054v3/demo.png
 - Figure: S0.F1
 - Description: Figure 1: An example of agent persuasion using different thinking-related content. Even meaningless padding or random tokens can enhance persuasiveness.
+
+## Source-Free Open-World RF Fingerprint Identification
+
+Local image `source-free-rf.webp` (1400 × 725) comes from Figure 2 on page 4. It shows the framework for adapting an RF fingerprint classifier to a mix of known and new devices.
+
+- Source: https://raw.githubusercontent.com/mlresearch/v306/main/assets/li26bl/li26bl.pdf
+- Version of record: https://proceedings.mlr.press/v306/li26bl.html
 
 ## Flooding Spread of Manipulated Knowledge in Llm-Based Multi-Agent Communities
 
@@ -121,6 +135,19 @@ Local image: `probing-privacy.webp` (593 × 559).
 - Source: https://raw.githubusercontent.com/mlresearch/v267/main/assets/ju25a/ju25a.pdf
 - Figure: Figure 3, page 3
 - Description: Figure 3. The overall process of the proposed probing method. We request MLLMs to train on datasets Df with task-irrelevant privacy data U1, followed by probing the capability of MLLMs to distinguish between seen privacy U1 and unseen privacy U2 in the inference phase. 
+
+## MIND: Towards Immersive Psychological Healing with Multi-Agent Inner Dialogue
+
+Local image `mind.webp` (1368 × 414) comes from Figure 2 on page 2. It shows the four agent roles and how they interact with the player.
+
+- Source: https://aclanthology.org/2025.findings-emnlp.499.pdf
+
+## FedDEAP: Adaptive Dual-Prompt Tuning for Multi-Domain Federated Learning
+
+Local image `feddeap.webp` (1370 × 520) comes from Figure 1. It shows client-side tuning of semantic and domain prompts alongside server-side aggregation.
+
+- Source: https://arxiv.org/html/2510.18837v1/final_framework.png
+- Version of record: https://doi.org/10.1145/3746027.3754587
 
 ## Investigating Multi-Hop Factual Shortcuts in Knowledge Editing of Large Language Models
 
