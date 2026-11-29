@@ -533,10 +533,31 @@ code {
   border-color: #cbd5e1;
 }
 
-.publication-list {
+.publication-list,
+.publication-year {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: 12px;
+}
+
+.publication-list {
+  gap: 24px;
+}
+
+.publication-year-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+.publication-year-title::after {
+  flex: 1;
+  border-top: 1px solid var(--line);
+  content: "";
 }
 
 .pub-card {

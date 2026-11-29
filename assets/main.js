@@ -259,7 +259,7 @@ function buildPubCard(pub) {
       ${figure}
       <div class="pub-content">
         <div class="pub-top">
-          <h3 class="pub-title">${title}</h3>
+          <h4 class="pub-title">${title}</h4>
           <div class="pub-meta">
             <span>${authors}</span>
           </div>
@@ -279,6 +279,27 @@ function matchQuery(pub, q) {
   return hay.includes(q);
 }
 
+function buildPublicationGroups(pubs) {
+  const byYear = new Map();
+  // Append in JSON order so the hand-curated order within each year is preserved.
+  for (const pub of pubs) {
+    const year = Number(pub.year);
+    const key = Number.isInteger(year) && year > 0 ? year : 0;
+    if (!byYear.has(key)) byYear.set(key, []);
+    byYear.get(key).push(pub);
+  }
+
+  return [...byYear]
+    .sort(([a], [b]) => b - a)
+    .map(([year, items]) => `
+      <section class="publication-year" aria-labelledby="pub-year-${year}">
+        <h3 class="publication-year-title" id="pub-year-${year}">${year || "Undated"}</h3>
+        ${items.map(buildPubCard).join("")}
+      </section>
+    `)
+    .join("");
+}
+
 async function initPublications() {
   const grid = document.getElementById("pub-grid");
   const countEl = document.getElementById("pub-count");
@@ -294,13 +315,11 @@ async function initPublications() {
     countEl.textContent = "0 publications";
     return;
   }
-  // IMPORTANT: keep the original order from data/publications.json.
-  // Users can manually reorder items in the JSON array.
   function render() {
     const q = norm(queryEl.value);
     const filtered = pubs.filter((p) => matchQuery(p, q));
     countEl.textContent = `${filtered.length} publication${filtered.length === 1 ? "" : "s"}`;
-    grid.innerHTML = filtered.map(buildPubCard).join("");
+    grid.innerHTML = buildPublicationGroups(filtered);
 
     window.__icons?.initIcons?.();
     initGitHubStarBadges(grid);
