@@ -36,6 +36,15 @@
     }
   },
   {
+    "date": "2026.11",
+    "icon": "🚀",
+    "text": "We are excited to release ACTOR, a framework that turns novels into character behavior trajectories for training literary role-playing agents!",
+    "link": {
+      "label": "ACTOR",
+      "url": "https://arxiv.org/abs/2611.03184"
+    }
+  },
+  {
     "date": "2026.09",
     "icon": "🚀",
     "text": "We are excited to release AI for Games in the Foundation Model Era, a comprehensive survey of foundation models across the game lifecycle!",
