@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026.11",
+    "icon": "🚀",
+    "text": "We are excited to release MUSE (Metacognitive Unison Self-Evolution), a prototype that helps agents diagnose capability gaps and improve through their own interactions!",
+    "link": {
+      "label": "MUSE",
+      "url": "https://agentevolution-muse.github.io/"
+    }
+  },
+  {
+    "date": "2026.11",
+    "icon": "🚀",
+    "text": "We are excited to release EvoViM, a self-evolving visual memory framework that helps agents answer questions posed after exploration!",
+    "link": {
+      "label": "EvoViM",
+      "url": "https://evovim.github.io/"
+    }
+  },
+  {
+    "date": "2026.11",
+    "icon": "🚀",
+    "text": "We are excited to release LiveGeo, a benchmark that tests geographic agents' decision-making in continuously evolving worlds grounded in real geography!",
+    "link": {
+      "label": "LiveGeo",
+      "url": "https://livegeoworld.github.io/"
+    }
+  },
+  {
     "date": "2026.09",
     "icon": "🚀",
     "text": "We are excited to release AI for Games in the Foundation Model Era, a comprehensive survey of foundation models across the game lifecycle!",
