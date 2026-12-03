@@ -1,5 +1,27 @@
 [
   {
+    "title": "Metacognitive Unison Self-Evolution",
+    "authors": "Zongru Wu, Hongbo Qiu, Yi Ren, Bobo Li, Tianjie Ju, Kelvin J. L. Koa, Wynne Hsu, Mong Li Lee, Hao Fei, Zhuosheng Zhang, Gongshen Liu, Michael Wooldridge, Shengqiong Wu",
+    "venue": "",
+    "year": 2026,
+    "kind": "",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.38731",
+      "huggingface": "https://huggingface.co/papers/2611.38731",
+      "pdf": "",
+      "code": "https://github.com/AgentEvolution-MUSE/MUSE",
+      "project": "https://agentevolution-muse.github.io/"
+    },
+    "first_author": false,
+    "status_rank": 0,
+    "image": {
+      "src": "./assets/images/publications/muse.webp",
+      "alt": "MUSE overview showing evolutionary gating, supervision generation, and coordinated component refinement",
+      "width": 1400,
+      "height": 973
+    }
+  },
+  {
     "title": "EvoViM: Recursively Self-Evolving Visual Agents for Exploration with Deferred Queries",
     "authors": "Xinyu Cao, Tianjie Ju, Zhuosheng Zhang",
     "venue": "",

@@ -4,6 +4,14 @@ Images selected from the corresponding papers or their authors’ project pages 
 
 The personality-editing thumbnail combines the paper’s probing and editing diagrams.
 
+## Metacognitive Unison Self-Evolution
+
+Local image `muse.webp` (1400 × 973) reproduces Figure 4, the MUSE framework overview, with resizing and WebP conversion.
+
+- Source: https://arxiv.org/html/2611.38731v1/overview.png
+- Paper and attribution: https://arxiv.org/abs/2611.38731v1
+- License: https://creativecommons.org/licenses/by-nc-nd/4.0/
+
 ## EvoViM: Recursively Self-Evolving Visual Agents for Exploration with Deferred Queries
 
 Local image: `evovim.webp` (825 × 432).
