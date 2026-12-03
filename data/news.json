@@ -10,6 +10,15 @@
   },
   {
     "date": "2026.11",
+    "icon": "🎉",
+    "text": "I’m thrilled to share that my PhD dissertation received a nomination in the 2026 CIPS Doctoral Dissertation Incentive Program!",
+    "link": {
+      "label": "2026 CIPS Doctoral Dissertation Incentive Program",
+      "url": "https://jutianjie.me/#awards"
+    }
+  },
+  {
+    "date": "2026.11",
     "icon": "🚀",
     "text": "We are excited to release EvoViM, a self-evolving visual memory framework that helps agents answer questions posed after exploration!",
     "link": {
