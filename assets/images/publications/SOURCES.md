@@ -91,6 +91,21 @@ Local image: `omniscientist.webp` (1400 × 817).
 - Figure: Project overview
 - Description: Figure 1. OmniScientist overview: observations, the scientific discovery engine, and verifiable discoveries.
 
+## Behavior Safety of Autonomous Interactive Agents: Risks, Attacks, Defenses and Evaluation
+
+`behavior-safety.webp` (1600 × 761) reproduces Figure 1 from the authors’ repository. It maps the evolution of interactive agents to the risks that emerged at each stage.
+
+- [Original figure](https://raw.githubusercontent.com/zuo-dot/Behavior-Safety-of-Autonomous-Interactive-Agents/main/assets/Fig1.png)
+- [Survey by Xinjie Lai and coauthors](https://www.researchgate.net/publication/410588217_Behavior_Safety_of_Autonomous_Interactive_Agents_Risks_Attacks_Defenses_and_Evaluation)
+
+## GUI-CIDER: Mid-training GUI Agents via Causal Internalization and Density-aware Exemplar Reselection
+
+`gui-cider.webp` (1400 × 725) reproduces Figure 2 on page 3. It shows data synthesis, example selection and mid-training.
+
+- [Original figure](https://arxiv.org/html/2605.28534v1/figures/pipeline.png)
+- [Paper by Zheng Wu and coauthors](https://arxiv.org/abs/2605.28534)
+- [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · Resized and converted to WebP.
+
 ## MineExplorer: Evaluating Open-World Exploration of MLLM Agents in Minecraft
 
 Local image: `mineexplorer.webp` (934 × 511).
@@ -145,7 +160,7 @@ Local image `source-free-rf.webp` (1400 × 725) comes from Figure 2 on page 4. I
 - Source: https://raw.githubusercontent.com/mlresearch/v306/main/assets/li26bl/li26bl.pdf
 - Version of record: https://proceedings.mlr.press/v306/li26bl.html
 
-## Flooding Spread of Manipulated Knowledge in Llm-Based Multi-Agent Communities
+## Flooding spread of manipulated knowledge in LLM-based multi-agent communities
 
 Local image: `knowledge-spread-journal.webp` (2000 × 1178).
 
@@ -153,6 +168,14 @@ Local image: `knowledge-spread-journal.webp` (2000 × 1178).
 - Article DOI: https://doi.org/10.1007/s11432-024-4663-2
 - Figure: Journal Figure 1, page 2 (version of record, Science China Information Sciences, July 2026).
 - Description: Complete four-panel overview of multi-agent manipulated knowledge spread and defenses: attacker goals, knowledge propagation and persistence, the two-stage attack, and defense strategies. Extracted directly from the journal PDF's embedded image.
+
+## Mobile-Aptus: Confidence-Driven Proactive and Robust Interaction in MLLM-Based Mobile-Using Agents
+
+`mobile-aptus.webp` (1567 × 547) reproduces Figure 3 on page 4 of the preprint. It shows how the agent learns to estimate and correct its confidence.
+
+- [Original figure](https://arxiv.org/html/2605.28629v1/figures/pipeline.png)
+- [Preprint by Zheng Wu and coauthors](https://arxiv.org/abs/2605.28629) · [IEEE TASLP article](https://doi.org/10.1109/TASLPRO.2026.3698245)
+- [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) · Converted to WebP at the original dimensions.
 
 ## Probing Then Editing Response Personality of Large Language Models
 
@@ -251,7 +274,7 @@ Local image: `psychological-persuasion.webp` (938 × 400).
 - Figure: S1.F1
 - Description: Figure 1 : Introduction of psychological persuasion in LLMs. We introduce 11 psychological strategies to explore their influence on the dual capabilities of LLMs in psychological persuasion and epistemic resistance, and propose an adaptive persuasion training approach enabling LLMs to dynamically select optimal strategies across different counterfactual scenarios.
 
-## Trojanrag: Retrieval-Augmented Generation Can Be Backdoor Driver in Large Language Models
+## TrojanRAG: Retrieval-augmented generation can be a backdoor driver in large language models
 
 Local image: `trojanrag.webp` (1400 × 552).
 
@@ -275,7 +298,7 @@ Local image: `ces.webp` (1234 × 539).
 - Figure: Figure 3, page 4
 - Description: Figure 3. The CES multi-agent loop framework. CES executes complex long-horizon tasks through the collaboration of three specialized agents. The Coordinator, as the task scheduling and decision-making core, combines the user’s high-level instruction and the current task state (provided by the State Tracker) to decompose the task into a clear atomic instruction. The Executor, acting as the tool, precisely executes this atomic instruction and interacts with the GUI environment. Finally, the State Tracker, as the memory, observes the Executor’s output and updates it into a high-semantic task state summary, which is then fed back to the Coordinator for the next step of decision- making. 
 
-## EVA: Red-Teaming GUI Agents via Evolving Indirect Prompt Injection
+## EVA: Evolving Semantic Adversaries for Red-Teaming GUI Agents Against Environmental Injection Attacks
 
 Local image: `eva.webp` (1085 × 469).
 
@@ -307,7 +330,7 @@ Local image: `agentghost.webp` (1142 × 375).
 - Figure: Figure 2, page 5
 - Description: Figure 2: Overview of AgentGhost. We first build three poisoning subsets—environment states, historical actions, and task progress—based on episodes aligned with the attack target. Then, a Min-Max optimization is applied to implant backdoors into the model. Finally, we simulate user behavior that unknowingly triggers AgentGhost. 
 
-## Dr. V: a Hierarchical Perception-Temporal-Cognition Framework to Diagnose Video Hallucination by Fine-Grained Spatial-Temporal Grounding
+## Dr.V: A Hierarchical Perception-Temporal-Cognition Framework to Diagnose Video Hallucination by Fine-Grained Spatial-Temporal Grounding
 
 Local image: `dr-v.webp` (996 × 283).
 

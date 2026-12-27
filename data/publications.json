@@ -260,6 +260,48 @@
     }
   },
   {
+    "title": "Behavior Safety of Autonomous Interactive Agents: Risks, Attacks, Defenses and Evaluation",
+    "authors": "Xinjie Lai, Weihao Zuo, Zheng Wu, Tianjie Ju, Haodong Zhao, Xiaofeng Zhang, Zhuosheng Zhang, Gongshen Liu, Xinpeng Zhang, Pengzhou Cheng",
+    "venue": "",
+    "year": 2026,
+    "kind": "Survey",
+    "links": {
+      "paper": "https://www.researchgate.net/publication/410588217_Behavior_Safety_of_Autonomous_Interactive_Agents_Risks_Attacks_Defenses_and_Evaluation",
+      "pdf": "",
+      "code": "https://github.com/zuo-dot/Behavior-Safety-of-Autonomous-Interactive-Agents",
+      "project": ""
+    },
+    "first_author": false,
+    "status_rank": 0,
+    "image": {
+      "src": "./assets/images/publications/behavior-safety.webp",
+      "alt": "Timeline of interactive agents and the safety risks that emerged as their capabilities grew",
+      "width": 1600,
+      "height": 761
+    }
+  },
+  {
+    "title": "GUI-CIDER: Mid-training GUI Agents via Causal Internalization and Density-aware Exemplar Reselection",
+    "authors": "Zheng Wu, Chengcheng Han, Zhengxi Lu, Tianjie Ju, Yanyu Chen, Qi Gu, Xunliang Cai, Zhuosheng Zhang",
+    "venue": "",
+    "year": 2026,
+    "kind": "",
+    "links": {
+      "paper": "https://arxiv.org/abs/2605.28534",
+      "pdf": "https://arxiv.org/pdf/2605.28534",
+      "code": "https://github.com/Wuzheng02/GUI-CIDER",
+      "project": ""
+    },
+    "first_author": false,
+    "status_rank": 0,
+    "image": {
+      "src": "./assets/images/publications/gui-cider.webp",
+      "alt": "GUI-CIDER synthesizes training data from interface interactions, selects examples and trains the agent",
+      "width": 1400,
+      "height": 725
+    }
+  },
+  {
     "title": "MineExplorer: Evaluating Open-World Exploration of MLLM Agents in Minecraft",
     "authors": "Tianjie Ju, Yueqing Sun, Zheng Wu, Wei Zhang, Yaqi Huo, Xi Su, Qi GU, Xunliang Cai, Gongshen Liu, Zhuosheng Zhang",
     "venue": "EMNLP 2026 (Main)",
@@ -407,14 +449,14 @@
     }
   },
   {
-    "title": "Flooding Spread of Manipulated Knowledge in Llm-Based Multi-Agent Communities",
-    "authors": "Tianjie Ju, Yiting Wang, Xinbei Ma, Pengzhou Cheng, Haodong Zhao, Yulong Wang, Lifeng Liu, Jian Xie, Zhuosheng Zhang, Gongshen Liu",
-    "venue": "SCIS 2025",
-    "year": 2025,
+    "title": "Flooding spread of manipulated knowledge in LLM-based multi-agent communities",
+    "authors": "Tianjie Ju, Yiting Wang, Yi Hua, Xinbei Ma, Pengzhou Cheng, Haodong Zhao, Yulong Wang, Lifeng Liu, Jian Xie, Zhuosheng Zhang, Gongshen Liu",
+    "venue": "SCIS 2026",
+    "year": 2026,
     "kind": "",
     "links": {
       "paper": "https://doi.org/10.1007/s11432-024-4663-2",
-      "pdf": "",
+      "pdf": "https://arxiv.org/pdf/2407.07791",
       "code": "https://github.com/Jometeorie/KnowledgeSpread",
       "project": ""
     },
@@ -426,6 +468,27 @@
       "alt": "Journal Figure 1: overview of multi-agent manipulated knowledge spread, the two-stage attack, and defense strategies",
       "width": 2000,
       "height": 1178
+    }
+  },
+  {
+    "title": "Mobile-Aptus: Confidence-Driven Proactive and Robust Interaction in MLLM-Based Mobile-Using Agents",
+    "authors": "Zheng Wu, Pengzhou Cheng, Zongru Wu, Yuan Guo, Tianjie Ju, Aston Zhang, Gongshen Liu, Zhuosheng Zhang",
+    "venue": "IEEE TASLP 2026",
+    "year": 2026,
+    "kind": "",
+    "links": {
+      "paper": "https://doi.org/10.1109/taslpro.2026.3698245",
+      "pdf": "https://arxiv.org/pdf/2605.28629",
+      "code": "https://github.com/Wuzheng02/Mobile-Aptus",
+      "project": ""
+    },
+    "first_author": false,
+    "status_rank": 1,
+    "image": {
+      "src": "./assets/images/publications/mobile-aptus.webp",
+      "alt": "How Mobile-Aptus learns confidence scores for actions and corrects them using similar cases",
+      "width": 1567,
+      "height": 547
     }
   },
   {
@@ -684,22 +747,22 @@
     }
   },
   {
-    "title": "Trojanrag: Retrieval-Augmented Generation Can Be Backdoor Driver in Large Language Models",
-    "authors": "Pengzhou Cheng, Yidong Ding, Tianjie Ju, Zongru Wu, Wei Du, Ping Yi, Zhuosheng Zhang, Gongshen Liu",
-    "venue": "",
-    "year": 2024,
+    "title": "TrojanRAG: Retrieval-augmented generation can be a backdoor driver in large language models",
+    "authors": "Pengzhou Cheng, Yidong Ding, Tianjie Ju, Zongru Wu, Wei Du, Haodong Zhao, Haiyang Yu, Ping Yi, Zhuosheng Zhang, Gongshen Liu",
+    "venue": "Neural Networks 2027 (online Nov 2026)",
+    "year": 2026,
     "kind": "",
     "links": {
-      "paper": "https://arxiv.org/abs/2405.13401",
-      "pdf": "",
+      "paper": "https://doi.org/10.1016/j.neunet.2026.109951",
+      "pdf": "https://arxiv.org/pdf/2405.13401",
       "code": "https://github.com/CTZhou-byte/TrojanRAG",
       "project": ""
     },
     "first_author": false,
-    "status_rank": 0,
+    "status_rank": 1,
     "image": {
       "src": "./assets/images/publications/trojanrag.webp",
-      "alt": "Overview of Trojanrag: Retrieval-Augmented Generation Can Be Backdoor Driver in Large Language Models",
+      "alt": "Overview of the two stages of TrojanRAG",
       "width": 1400,
       "height": 552
     }
@@ -747,22 +810,22 @@
     }
   },
   {
-    "title": "EVA: Red-Teaming GUI Agents via Evolving Indirect Prompt Injection",
-    "authors": "Yijie Lu, Tianjie Ju, Manman Zhao, Xinbei Ma, Yuan Guo, ZhuoSheng Zhang",
+    "title": "EVA: Evolving Semantic Adversaries for Red-Teaming GUI Agents Against Environmental Injection Attacks",
+    "authors": "Yijie Lu, Manman Zhao, Tianjie Ju, Zihe Yan, Xinbei Ma, Yuan Guo, Daizong Ding, Gongshen Liu, Zhuosheng Zhang",
     "venue": "ACL 2026 (Findings)",
     "year": 2026,
     "kind": "",
     "links": {
       "paper": "https://aclanthology.org/2026.findings-acl.1230/",
-      "pdf": "",
+      "pdf": "https://aclanthology.org/2026.findings-acl.1230.pdf",
       "code": "",
       "project": ""
     },
     "first_author": false,
-    "status_rank": 0,
+    "status_rank": 1,
     "image": {
       "src": "./assets/images/publications/eva.webp",
-      "alt": "Overview of EVA: Red-Teaming GUI Agents via Evolving Indirect Prompt Injection",
+      "alt": "Overview of the offline and online evaluation stages of EVA",
       "width": 1085,
       "height": 469
     }
@@ -811,18 +874,18 @@
   },
   {
     "title": "Hidden Ghost Hand: Unveiling Backdoor Vulnerabilities in MLLM-Powered Mobile GUI Agents",
-    "authors": "Pengzhou Cheng, Haowen Hu, Zheng Wu, Zongru Wu, Tianjie Ju, Zhuosheng Zhang, Gongshen Liu",
-    "venue": "",
+    "authors": "Pengzhou Cheng, Haowen Hu, Zheng Wu, Zongru Wu, Tianjie Ju, Daizong Ding, Zhuosheng Zhang, Gongshen Liu",
+    "venue": "EMNLP 2025 (Findings)",
     "year": 2025,
     "kind": "",
     "links": {
       "paper": "https://aclanthology.org/2025.findings-emnlp.411/",
-      "pdf": "",
+      "pdf": "https://aclanthology.org/2025.findings-emnlp.411.pdf",
       "code": "",
       "project": ""
     },
     "first_author": false,
-    "status_rank": 0,
+    "status_rank": 1,
     "image": {
       "src": "./assets/images/publications/agentghost.webp",
       "alt": "Overview of Hidden Ghost Hand: Unveiling Backdoor Vulnerabilities in MLLM-Powered Mobile GUI Agents",
@@ -831,22 +894,22 @@
     }
   },
   {
-    "title": "Dr. V: a Hierarchical Perception-Temporal-Cognition Framework to Diagnose Video Hallucination by Fine-Grained Spatial-Temporal Grounding",
+    "title": "Dr.V: A Hierarchical Perception-Temporal-Cognition Framework to Diagnose Video Hallucination by Fine-Grained Spatial-Temporal Grounding",
     "authors": "Meng Luo, Shengqiong Wu, Liqiang Jing, Tianjie Ju, Li Zheng, Jinxiang Lai, Tianlong Wu, Xinya Du, Jian Li, Siyuan Yan, Jiebo Luo, William Yang Wang, Hao Fei, Mong-Li Lee, Wynne Hsu",
-    "venue": "",
-    "year": 2025,
+    "venue": "IJCV 2026",
+    "year": 2026,
     "kind": "",
     "links": {
       "paper": "https://doi.org/10.1007/s11263-026-02831-1",
-      "pdf": "",
+      "pdf": "https://arxiv.org/pdf/2509.11866",
       "code": "https://github.com/Eurekaleo/Dr.V",
       "project": ""
     },
     "first_author": false,
-    "status_rank": 0,
+    "status_rank": 1,
     "image": {
       "src": "./assets/images/publications/dr-v.webp",
-      "alt": "Overview of Dr. V: a Hierarchical Perception-Temporal-Cognition Framework to Diagnose Video Hallucination by Fine-Grained Spatial-Temporal Grounding",
+      "alt": "Dr.V framework for diagnosing video hallucinations through spatial and temporal grounding",
       "width": 996,
       "height": 283
     }
