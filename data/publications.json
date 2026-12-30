@@ -344,27 +344,6 @@
     }
   },
   {
-    "title": "Causal Probing for Internal Visual Representations in Multimodal Large Language Models",
-    "authors": "Zehao Deng, Tianjie Ju, Zheng Wu, Liangbo He, Jun Lan, Huijia Zhu, Weiqiang Wang, Zhuosheng Zhang",
-    "venue": "EMNLP 2026 (Main)",
-    "year": 2026,
-    "kind": "",
-    "links": {
-      "paper": "https://arxiv.org/abs/2605.05593",
-      "pdf": "",
-      "code": "",
-      "project": ""
-    },
-    "first_author": true,
-    "status_rank": 2,
-    "image": {
-      "src": "./assets/images/publications/causal-probing.webp",
-      "alt": "Overview of Causal Probing for Internal Visual Representations in Multimodal Large Language Models",
-      "width": 1400,
-      "height": 689
-    }
-  },
-  {
     "title": "Do GUI Agents Know When Not to Act? Enabling Conflict-Aware Termination for Multimodal GUI Agents",
     "authors": "Zhaoyuan Huang, Tianjie Ju, Pengzhou Cheng, Zheng Wu, Yansi Li, Chuanbiao Song, Jun Lan, Huijia Zhu, Weiqiang Wang, Zhuosheng Zhang",
     "venue": "EMNLP 2026 (Main)",
@@ -786,27 +765,6 @@
       "alt": "Overview of Os-Kairos: Adaptive Interaction for Mllm-Powered Gui Agents",
       "width": 1133,
       "height": 613
-    }
-  },
-  {
-    "title": "Training High-Level Schedulers with Execution-Feedback Reinforcement Learning for Long-Horizon GUI Automation",
-    "authors": "Zehao Deng, Tianjie Ju, Zheng Wu, Zhuosheng Zhang, Gongshen Liu",
-    "venue": "CVPR 2026",
-    "year": 2026,
-    "kind": "",
-    "links": {
-      "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Deng_Training_High-Level_Schedulers_with_Execution-Feedback_Reinforcement_Learning_for_Long-Horizon_GUI_CVPR_2026_paper.html",
-      "pdf": "",
-      "code": "https://github.com/hehehahi4/CES",
-      "project": ""
-    },
-    "first_author": false,
-    "status_rank": 0,
-    "image": {
-      "src": "./assets/images/publications/ces.webp",
-      "alt": "Overview of Training High-Level Schedulers with Execution-Feedback Reinforcement Learning for Long-Horizon GUI Automation",
-      "width": 1234,
-      "height": 539
     }
   },
   {
